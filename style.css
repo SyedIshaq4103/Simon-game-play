@@ -1,0 +1,32 @@
+    body{
+        text-align: center;
+
+    }
+    .btn-container{
+   
+        display: flex;
+        justify-content: center;
+
+    }
+    .btn-box{
+              height: 100px;
+        width: 100px;
+        margin: 2em;
+        border-radius: 50%;
+        border:10px solid black;
+    }
+   .yellow{
+    background-color: yellow;
+   }
+   .red{
+    background-color: red;
+   }
+   .purple{
+    background-color: purple;
+   }
+   .green{
+    background-color: green;
+   }
+   .flash{
+    background-color: azure;
+   }

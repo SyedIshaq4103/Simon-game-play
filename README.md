@@ -1,2 +1,2 @@
 # Simon-game-play
-This a project of Simon Game play
+This my new  project of Simon Game play
